@@ -31,3 +31,25 @@ export interface ZipCodeApiProps {
   siafi: string;
   erro?: boolean;
 }
+
+export interface StateApiProps {
+  id: number;
+  sigla: string;
+  nome: string;
+  regiao: {
+    id: string;
+    sigla: string;
+    nome: string;
+  }
+}
+
+export interface StateProps {
+  id: number;
+  acronym: string;
+  name: string;
+  region: {
+    id: string;
+    acronym: string;
+    name: string;
+  }
+}

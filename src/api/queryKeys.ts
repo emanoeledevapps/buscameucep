@@ -1,3 +1,4 @@
 export enum QueryKeys {
-  getZipCodeDetails = 'getZipCodeDetails'
+  getZipCodeDetails = 'getZipCodeDetails',
+  useStates = 'useStates',
 }

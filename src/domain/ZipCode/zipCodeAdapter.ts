@@ -1,4 +1,4 @@
-import { ZipCodeApiProps, ZipCodeProps } from "./types";
+import { StateApiProps, StateProps, ZipCodeApiProps, ZipCodeProps } from "./types";
 
 function toZipCodeDetails(responseApi: ZipCodeApiProps): ZipCodeProps {
   return {
@@ -19,6 +19,20 @@ function toZipCodeDetails(responseApi: ZipCodeApiProps): ZipCodeProps {
   }
 }
 
+function parseState(data: StateApiProps): StateProps {
+  return {
+    id: data.id,
+    acronym: data.sigla,
+    name: data.nome,
+    region: {
+      id: data.regiao.id,
+      acronym: data.regiao.sigla,
+      name: data.regiao.nome
+    }
+  }
+}
+
 export const zipCodeAdapter = {
-  toZipCodeDetails
+  toZipCodeDetails,
+  parseState
 }

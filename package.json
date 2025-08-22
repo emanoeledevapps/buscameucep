@@ -21,6 +21,8 @@
     "react": "19.1.0",
     "react-native": "0.80.2",
     "react-native-bootsplash": "^6.3.10",
+    "react-native-modalize": "^2.1.1",
+    "react-native-portalize": "^1.0.7",
     "react-native-reanimated": "^4.0.0",
     "react-native-safe-area-context": "^5.4.0",
     "react-native-screens": "^4.13.1",
